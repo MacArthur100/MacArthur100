@@ -1,3 +1,6 @@
+<img width="1600" height="400" alt="banner" src="https://github.com/user-attachments/assets/b0d448ee-8752-4cce-b8a9-538f7f17cb8e" />
+
+
 # Mac Arthur Garcia
 
 ### Python Developer | Founder of MA Soluções Digitais
