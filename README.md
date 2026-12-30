@@ -1,16 +1,78 @@
-## Hi there 👋
+# Mac Arthur Garcia
 
-<!--
-**MacArthur100/MacArthur100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Founder of MA Soluções Digitais
 
-Here are some ideas to get you started:
+**Data Quality • Business Automation • AI Solutions**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I develop software that helps businesses improve data quality, automate repetitive processes, and identify new commercial opportunities.
+
+As the founder of MA Soluções Digitais, I focus on building practical software solutions for real business challenges.
+
+Based in Brazil | Available for international remote projects
+
+---
+
+## Core Expertise
+
+- Python Software Development
+- Data Cleaning and Validation
+- Business Process Automation
+- Excel and CSV Processing
+- Desktop Application Development
+- CRM and AI Integration
+- Business Data Analysis
+
+---
+
+## Technologies & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+
+---
+
+## Portfolio Projects
+
+| Project | Description |
+|---|---|
+| Python Data Quality Toolkit | Data validation, cleaning and duplicate detection |
+| Business Automation Toolkit | Automated financial reporting and invoice analysis |
+
+---
+
+## Commercial Software
+
+### MA Data Cleaner
+Desktop application for business data cleaning, validation, duplicate detection and data quality analysis.
+
+### MA Recovery — In Development
+Software designed to identify inactive customers, forgotten sales opportunities and potential revenue recovery.
+
+### MA CRM
+Customer relationship management solutions with AI-powered assistance and business automation.
+
+---
+
+## Development Philosophy
+
+> Develop intelligently.
+> Test rigorously.
+> Deliver responsibly.
+
+---
+
+## Let's Work Together
+
+I'm available for freelance projects, international collaborations and business software development.
+
+- Website: [MA Soluções Digitais](https://masolucoesdigitais.com)
+- Email: [atendimento@masolucoesdigitais.com](mailto:atendimento@masolucoesdigitais.com)
+- Location: São Paulo, Brazil
+
+---
+
+**MA Soluções Digitais | Technology and intelligence for business growth.**
